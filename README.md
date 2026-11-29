@@ -25,3 +25,6 @@ An end-to-end retail business intelligence project utilizing **SQL** for data cl
 * `.sql` – SQL queries for data cleaning, transformation, and validation *(agar file upload kar rahe hain toh)*
 * `.pbix` – Interactive Power BI dashboard file
 * `.pdf` – Exported visual report of the dashboard
+
+## Dashboard Preview
+![Page 1](Screenshot%202026-11-30%20035217.png)
